@@ -79,10 +79,10 @@
             "despawn_timer": 600,
             "include_ps_link": true,
             "disabled": [
-                false,
-                ""
+                true,
+                "Unobtainable"
             ],
-            "hidden": false
+            "hidden": true
         },
         {
             "id": 0,
@@ -95,10 +95,10 @@
             "despawn_timer": 600,
             "include_ps_link": true,
             "disabled": [
-                false,
-                ""
+                true,
+                "Unobtainable"
             ],
-            "hidden": false
+            "hidden": true
         }
     ]
 }
