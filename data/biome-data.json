@@ -407,5 +407,80 @@
         "always_send": true,
         "dev_biome": true,
         "rpc_compatible": true
+    },
+    {
+        "name": "踊",
+        "display": "踊 (Odo)",
+        "visuals": {
+            "primary_hex": "0x080829",
+            "preview_image": "https://raw.githubusercontent.com/vexsyx/OysterDetector/refs/heads/main/assets/odo.png",
+            "asset_id": 107114559110957,
+            "emoji": "🕺"
+        },
+        "unobtainable": false,
+        "always_send": true,
+        "dev_biome": false,
+        "current_event": true,
+        "rpc_compatible": true
+    },
+    {
+        "name": "唱",
+        "display": "唱 (Show)",
+        "visuals": {
+            "primary_hex": "0xD2CF76",
+            "preview_image": "https://raw.githubusercontent.com/vexsyx/OysterDetector/refs/heads/main/assets/show.png",
+            "asset_id": 107114559110957,
+            "emoji": "🕺"
+        },
+        "unobtainable": false,
+        "always_send": true,
+        "dev_biome": false,
+        "current_event": true,
+        "rpc_compatible": true
+    },
+    {
+        "name": "うっせぇわ",
+        "display": "うっせぇわ (Usseewa)",
+        "visuals": {
+            "primary_hex": "0xBE2437",
+            "preview_image": "https://raw.githubusercontent.com/vexsyx/OysterDetector/refs/heads/main/assets/usseewa.png",
+            "asset_id": 107114559110957,
+            "emoji": "🕺"
+        },
+        "unobtainable": false,
+        "always_send": true,
+        "dev_biome": false,
+        "current_event": true,
+        "rpc_compatible": true
+    },
+    {
+        "name": "ビバリウム",
+        "display": "ビバリウム (Vivarium)",
+        "visuals": {
+            "primary_hex": "0x062DC9",
+            "preview_image": "https://raw.githubusercontent.com/vexsyx/OysterDetector/refs/heads/main/assets/vivarium.png",
+            "asset_id": 107114559110957,
+            "emoji": "🕺"
+        },
+        "unobtainable": false,
+        "always_send": true,
+        "dev_biome": false,
+        "current_event": true,
+        "rpc_compatible": true
+    },
+    {
+        "name": "モンストロ",
+        "display": "モンストロ (Monstruo)",
+        "visuals": {
+            "primary_hex": "0xCF2ECF",
+            "preview_image": "https://raw.githubusercontent.com/vexsyx/OysterDetector/refs/heads/main/assets/monstruo.png",
+            "asset_id": 107114559110957,
+            "emoji": "🕺"
+        },
+        "unobtainable": false,
+        "always_send": true,
+        "dev_biome": false,
+        "current_event": true,
+        "rpc_compatible": true
     }
 ]

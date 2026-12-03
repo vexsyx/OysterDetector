@@ -6431,6 +6431,91 @@
         }
     },
     {
+        "identifier": "Odo",
+        "properties": {
+            "name": "踊 (Odo)",
+            "base_chance": 24000,
+            "unobtainable": false,
+            "biome_amplifier": [
+                "踊",
+                1
+            ],
+            "biome_amplifiers": {
+                "踊": 1
+            },
+            "rarity_override": "1 in 24,000 (In ***[ 踊 (ODO) ]***)",
+            "rank": "unobtainable"
+        }
+    },
+    {
+        "identifier": "Show",
+        "properties": {
+            "name": "唱 (Show)",
+            "base_chance": 28000,
+            "unobtainable": false,
+            "biome_amplifier": [
+                "唱",
+                1
+            ],
+            "biome_amplifiers": {
+                "唱": 1
+            },
+            "rarity_override": "1 in 28,000 (In ***[ 唱 (SHOW) ]***)",
+            "rank": "unobtainable"
+        }
+    },
+    {
+        "identifier": "Usseewa",
+        "properties": {
+            "name": "うっせぇわ (Usseewa)",
+            "base_chance": 43000,
+            "unobtainable": false,
+            "biome_amplifier": [
+                "うっせぇわ",
+                1
+            ],
+            "biome_amplifiers": {
+                "うっせぇわ": 1
+            },
+            "rarity_override": "1 in 43,000 (In ***[ うっせぇわ (USSEEWA) ]***)",
+            "rank": "unobtainable"
+        }
+    },
+    {
+        "identifier": "Vivarium",
+        "properties": {
+            "name": "ビバリウム (Vivarium)",
+            "base_chance": 20500,
+            "unobtainable": false,
+            "biome_amplifier": [
+                "ビバリウム",
+                1
+            ],
+            "biome_amplifiers": {
+                "ビバリウム": 1
+            },
+            "rarity_override": "1 in 20,500 (In ***[ ビバリウム (VIVARIUM) ]***)",
+            "rank": "unobtainable"
+        }
+    },
+    {
+        "identifier": "Monstruo",
+        "properties": {
+            "name": "モンストロ (Monstruo)",
+            "base_chance": 19000,
+            "unobtainable": false,
+            "biome_amplifier": [
+                "モンストロ",
+                1
+            ],
+            "biome_amplifiers": {
+                "モンストロ": 1
+            },
+            "rarity_override": "1 in 19,000 (In ***[ モンストロ (MONSTRUO) ]***)",
+            "rank": "unobtainable"
+        }
+    },
+    {
         "identifier": "Morning_Star",
         "properties": {
             "name": "Morning Star",
