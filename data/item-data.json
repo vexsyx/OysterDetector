@@ -19,7 +19,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Common"
     },
     {
       "id": "speed_potion",
@@ -34,7 +36,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Common"
     },
     {
       "id": "lucky_potion_l",
@@ -50,7 +54,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Common"
     },
     {
       "id": "lucky_potion_xl",
@@ -66,7 +72,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Common"
     },
     {
       "id": "speed_potion_l",
@@ -82,7 +90,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Common"
     },
     {
       "id": "speed_potion_xl",
@@ -98,7 +108,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Common"
     },
     {
       "id": "fortune_spoid_i",
@@ -113,7 +125,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Uncommon"
     },
     {
       "id": "fortune_spoid_ii",
@@ -128,7 +142,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Uncommon"
     },
     {
       "id": "fortune_spoid_iii",
@@ -143,7 +159,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Uncommon"
     },
     {
       "id": "fortune_potion_i",
@@ -158,7 +176,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Uncommon"
     },
     {
       "id": "fortune_potion_ii",
@@ -173,7 +193,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Uncommon"
     },
     {
       "id": "fortune_potion_iii",
@@ -188,7 +210,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Uncommon"
     },
     {
       "id": "haste_potion_i",
@@ -203,7 +227,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Uncommon"
     },
     {
       "id": "haste_potion_ii",
@@ -218,7 +244,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Uncommon"
     },
     {
       "id": "haste_potion_iii",
@@ -233,7 +261,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Uncommon"
     },
     {
       "id": "potion_of_bound",
@@ -248,7 +278,9 @@
       "consumable": true,
       "min_rolls": 10000,
       "use_note": "10,000 rolls required.",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Epic"
     },
     {
       "id": "heavenly_potion",
@@ -263,7 +295,9 @@
       "usage_reviewed": true,
       "consumable": true,
       "min_rolls": 25000,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Legendary"
     },
     {
       "id": "rage_potion",
@@ -278,7 +312,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Rare"
     },
     {
       "id": "diver_potion",
@@ -293,7 +329,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Rare"
     },
     {
       "id": "jewelry_potion",
@@ -308,7 +346,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Rare"
     },
     {
       "id": "zombie_potion",
@@ -323,7 +363,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Rare"
     },
     {
       "id": "godly_potion_zeus",
@@ -339,7 +381,9 @@
       "usage_reviewed": true,
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Legendary"
     },
     {
       "id": "godly_potion_poseidon",
@@ -355,7 +399,9 @@
       "usage_reviewed": true,
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Legendary"
     },
     {
       "id": "godly_potion_hades",
@@ -371,7 +417,9 @@
       "usage_reviewed": true,
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Legendary"
     },
     {
       "id": "godlike_potion",
@@ -386,7 +434,9 @@
       "consumable": true,
       "min_rolls": 50000,
       "use_note": "50,000 rolls required.",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Mythical"
     },
     {
       "id": "mixed_potion",
@@ -401,7 +451,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Common"
     },
     {
       "id": "strange_potion_i",
@@ -416,7 +468,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Rare"
     },
     {
       "id": "strange_potion_ii",
@@ -431,7 +485,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Rare"
     },
     {
       "id": "oblivion_potion",
@@ -446,7 +502,9 @@
       "usage_reviewed": true,
       "consumable": true,
       "min_rolls": 50000,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Oblivion"
     },
     {
       "id": "warp_potion",
@@ -461,7 +519,9 @@
       "usage_reviewed": true,
       "consumable": true,
       "min_rolls": 100000,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Legendary"
     },
     {
       "id": "transcendent_potion",
@@ -476,7 +536,9 @@
       "usage_reviewed": true,
       "consumable": true,
       "min_rolls": 100000,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Mythical"
     },
     {
       "id": "gladiator_potion",
@@ -492,7 +554,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Rare"
     },
     {
       "id": "forbidden_potion_i",
@@ -508,7 +572,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Other"
     },
     {
       "id": "forbidden_potion_ii",
@@ -524,7 +590,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Other"
     },
     {
       "id": "forbidden_potion_iii",
@@ -540,7 +608,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Other"
     },
     {
       "id": "void_heart",
@@ -558,7 +628,9 @@
       "usage_reviewed": true,
       "consumable": true,
       "min_rolls": 50000,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Other"
     },
     {
       "id": "raid_potion",
@@ -573,7 +645,9 @@
       "consumable": true,
       "min_rolls": 0,
       "use_note": "",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Other"
     },
     {
       "id": "potion_of_the_dune",
@@ -588,7 +662,9 @@
       "use_note": "50,000 rolls required.",
       "consumable": true,
       "min_rolls": 50000,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Other"
     },
     {
       "id": "red_moon_potion_i",
@@ -604,7 +680,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 50000,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Other"
     },
     {
       "id": "red_moon_potion_ii",
@@ -620,7 +698,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 50000,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Other"
     },
     {
       "id": "popping_potion",
@@ -635,7 +715,9 @@
       "consumable": true,
       "min_rolls": 1000,
       "use_note": "1,000 rolls required.",
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Rare"
     },
     {
       "id": "heavenly_potion_i",
@@ -650,7 +732,9 @@
       "usage_reviewed": true,
       "consumable": true,
       "min_rolls": 10000,
-      "unobtainable": true
+      "unobtainable": true,
+      "tier": "Potion",
+      "subtier": "Legendary"
     },
     {
       "id": "heavenly_potion_ii",
@@ -665,22 +749,9 @@
       "use_note": "25,000 rolls required. Unobtainable; replaced by Heavenly Potion.",
       "consumable": true,
       "min_rolls": 25000,
-      "unobtainable": true
-    },
-    {
-      "id": "universe_potion_i",
-      "name": "Universe Potion I",
-      "inventory_name": "Universe Potion I",
-      "search_text": "Universe Potion I",
-      "category": "Potion",
-      "availability": "legacy",
-      "usable": false,
-      "source_url": "https://sol-rng.fandom.com/wiki/Universe_Potion_I",
-      "use_note": "No longer usable.",
-      "usage_reviewed": true,
-      "consumable": true,
-      "min_rolls": 0,
-      "unobtainable": true
+      "unobtainable": true,
+      "tier": "Potion",
+      "subtier": "Legendary"
     },
     {
       "id": "huge_fortune_potion_i",
@@ -696,7 +767,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": true
+      "unobtainable": true,
+      "tier": "Potion",
+      "subtier": "Uncommon"
     },
     {
       "id": "santa_claus_potion",
@@ -713,7 +786,9 @@
       "consumable": true,
       "min_rolls": 0,
       "unobtainable": false,
-      "event_override": "Winter 2025"
+      "event_override": "Winter 2025",
+      "tier": "Potion",
+      "subtier": "Other"
     },
     {
       "id": "sizemin_potion",
@@ -721,14 +796,16 @@
       "inventory_name": "Sizemin Potion",
       "search_text": "Sizemin Potion",
       "category": "Potion",
-      "availability": "standard",
-      "usable": null,
+      "availability": "legacy",
+      "usable": true,
       "source_url": "https://sol-rng.fandom.com/wiki/Items",
-      "usage_reviewed": false,
-      "use_note": "Automatic use unavailable.",
+      "usage_reviewed": true,
+      "use_note": "Unobtainable.",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": true,
+      "tier": "Potion",
+      "subtier": "Epic"
     },
     {
       "id": "sizemax_potion",
@@ -744,7 +821,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Epic"
     },
     {
       "id": "pump_king_s_blood",
@@ -761,7 +840,9 @@
       "consumable": true,
       "min_rolls": 50000,
       "unobtainable": false,
-      "event_override": "Halloween 2026"
+      "event_override": "Halloween 2026",
+      "tier": "Potion",
+      "subtier": "Other"
     },
     {
       "id": "rudolph_potion",
@@ -778,7 +859,9 @@
       "consumable": true,
       "min_rolls": 0,
       "unobtainable": false,
-      "event_override": "Winter 2025"
+      "event_override": "Winter 2025",
+      "tier": "Potion",
+      "subtier": "Other"
     },
     {
       "id": "elf_potion",
@@ -795,24 +878,9 @@
       "consumable": true,
       "min_rolls": 0,
       "unobtainable": false,
-      "event_override": "Winter 2025"
-    },
-    {
-      "id": "npc_potion",
-      "name": "NPC Potion",
-      "inventory_name": "NPC Potion",
-      "search_text": "NPC Potion",
-      "category": "Potion",
-      "availability": "event",
-      "usable": false,
-      "source_url": "https://sol-rng.fandom.com/wiki/NPC_Potion",
-      "usage_reviewed": true,
-      "use_note": "Expired; cannot be used.",
-      "review_method": "cached_article",
-      "consumable": true,
-      "min_rolls": 0,
-      "unobtainable": false,
-      "event_override": "Valentines Day 2026"
+      "event_override": "Winter 2025",
+      "tier": "Potion",
+      "subtier": "Other"
     },
     {
       "id": "tidal_shifter_potion",
@@ -820,15 +888,17 @@
       "inventory_name": "Tidal Shifter Potion",
       "search_text": "Tidal Shifter Potion",
       "category": "Potion",
-      "availability": "event",
-      "usable": null,
+      "availability": "legacy",
+      "usable": true,
       "source_url": "https://sol-rng.fandom.com/wiki/Items",
-      "usage_reviewed": false,
-      "use_note": "Automatic use unavailable.",
+      "usage_reviewed": true,
+      "use_note": "Unobtainable.",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false,
-      "event_override": "Summer 2026"
+      "unobtainable": true,
+      "event_override": "Summer 2026",
+      "tier": "Potion",
+      "subtier": "Other"
     },
     {
       "id": "tear_of_the_goddess",
@@ -836,15 +906,17 @@
       "inventory_name": "Tear of the Goddess",
       "search_text": "Tear of the Goddess",
       "category": "Potion",
-      "availability": "event",
-      "usable": null,
+      "availability": "legacy",
+      "usable": true,
       "source_url": "https://sol-rng.fandom.com/wiki/Items",
-      "usage_reviewed": false,
-      "use_note": "Automatic use unavailable.",
+      "usage_reviewed": true,
+      "use_note": "Unobtainable.",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false,
-      "event_override": "Summer 2026"
+      "unobtainable": true,
+      "event_override": "Summer 2026",
+      "tier": "Potion",
+      "subtier": "Other"
     },
     {
       "id": "hwachae",
@@ -861,7 +933,9 @@
       "consumable": true,
       "min_rolls": 0,
       "unobtainable": false,
-      "event_override": "Summer 2026"
+      "event_override": "Summer 2026",
+      "tier": "Potion",
+      "subtier": "Epic"
     },
     {
       "id": "rune_of_wind",
@@ -877,7 +951,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Rune",
+      "subtier": ""
     },
     {
       "id": "rune_of_frost",
@@ -893,7 +969,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Rune",
+      "subtier": ""
     },
     {
       "id": "rune_of_rainstorm",
@@ -909,7 +987,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Rune",
+      "subtier": ""
     },
     {
       "id": "rune_of_dust",
@@ -925,7 +1005,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Rune",
+      "subtier": ""
     },
     {
       "id": "rune_of_hell",
@@ -941,7 +1023,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Rune",
+      "subtier": ""
     },
     {
       "id": "rune_of_galaxy",
@@ -957,7 +1041,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Rune",
+      "subtier": ""
     },
     {
       "id": "rune_of_heaven",
@@ -973,7 +1059,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Rune",
+      "subtier": ""
     },
     {
       "id": "rune_of_corruption",
@@ -989,7 +1077,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Rune",
+      "subtier": ""
     },
     {
       "id": "rune_of_nothing",
@@ -1005,7 +1095,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Rune",
+      "subtier": ""
     },
     {
       "id": "rune_of_eclipse",
@@ -1021,7 +1113,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Rune",
+      "subtier": ""
     },
     {
       "id": "rune_of_everything",
@@ -1037,7 +1131,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Rune",
+      "subtier": ""
     },
     {
       "id": "stella_s_candle",
@@ -1053,7 +1149,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Tool",
+      "subtier": ""
     },
     {
       "id": "incense_burner",
@@ -1069,22 +1167,9 @@
       "review_method": "cached_article",
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
-    },
-    {
-      "id": "portable_device",
-      "name": "Portable Device",
-      "inventory_name": "Portable Device",
-      "search_text": "Portable Device",
-      "category": "Tool",
-      "availability": "standard",
-      "usable": null,
-      "source_url": "https://sol-rng.fandom.com/wiki/Items",
-      "usage_reviewed": false,
-      "use_note": "Automatic use unavailable.",
-      "consumable": true,
-      "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Tool",
+      "subtier": ""
     },
     {
       "id": "singularity_catalyst",
@@ -1103,7 +1188,9 @@
       ],
       "consumable": true,
       "min_rolls": 0,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Tool",
+      "subtier": ""
     },
     {
       "id": "pumpkin",
@@ -1120,7 +1207,9 @@
       "consumable": true,
       "min_rolls": 0,
       "unobtainable": false,
-      "event_override": "Halloween 2026"
+      "event_override": "Halloween 2026",
+      "tier": "Misc",
+      "subtier": ""
     },
     {
       "id": "wish_stars",
@@ -1137,7 +1226,9 @@
       "consumable": true,
       "min_rolls": 10000,
       "unobtainable": false,
-      "event_override": "Winter 2025"
+      "event_override": "Winter 2025",
+      "tier": "Misc",
+      "subtier": ""
     },
     {
       "id": "bounty_medal",
@@ -1154,7 +1245,9 @@
       "consumable": true,
       "min_rolls": 0,
       "unobtainable": false,
-      "event_override": "Halloween 2026"
+      "event_override": "Halloween 2026",
+      "tier": "Misc",
+      "subtier": ""
     },
     {
       "id": "cursed_rune_fragment",
@@ -1175,7 +1268,9 @@
       "consumable": true,
       "min_rolls": 0,
       "unobtainable": false,
-      "event_override": "Halloween 2026"
+      "event_override": "Halloween 2026",
+      "tier": "Misc",
+      "subtier": ""
     },
     {
       "id": "blood_pack",
@@ -1192,87 +1287,9 @@
       "consumable": true,
       "min_rolls": 0,
       "unobtainable": false,
-      "event_override": "Halloween 2026"
-    },
-    {
-      "id": "glowing_snow_globe",
-      "name": "Glowing Snow Globe",
-      "inventory_name": "Glowing Snow Globe",
-      "search_text": "Glowing Snow Globe",
-      "category": "Item",
-      "availability": "event",
-      "usable": null,
-      "source_url": "https://sol-rng.fandom.com/wiki/Items",
-      "usage_reviewed": false,
-      "use_note": "Automatic use unavailable.",
-      "consumable": true,
-      "min_rolls": 0,
-      "unobtainable": false,
-      "event_override": "Winter 2025"
-    },
-    {
-      "id": "berry_candy",
-      "name": "Berry Candy",
-      "inventory_name": "Berry Candy",
-      "search_text": "Berry Candy",
-      "category": "Item",
-      "availability": "event",
-      "usable": null,
-      "source_url": "https://sol-rng.fandom.com/wiki/Items",
-      "usage_reviewed": false,
-      "use_note": "Automatic use unavailable.",
-      "consumable": true,
-      "min_rolls": 0,
-      "unobtainable": false,
-      "event_override": "Winter 2025"
-    },
-    {
-      "id": "mint_candy",
-      "name": "Mint Candy",
-      "inventory_name": "Mint Candy",
-      "search_text": "Mint Candy",
-      "category": "Item",
-      "availability": "event",
-      "usable": null,
-      "source_url": "https://sol-rng.fandom.com/wiki/Items",
-      "usage_reviewed": false,
-      "use_note": "Automatic use unavailable.",
-      "consumable": true,
-      "min_rolls": 0,
-      "unobtainable": false,
-      "event_override": "Winter 2025"
-    },
-    {
-      "id": "peppermint_candy",
-      "name": "Peppermint Candy",
-      "inventory_name": "Peppermint Candy",
-      "search_text": "Peppermint Candy",
-      "category": "Item",
-      "availability": "event",
-      "usable": null,
-      "source_url": "https://sol-rng.fandom.com/wiki/Items",
-      "usage_reviewed": false,
-      "use_note": "Automatic use unavailable.",
-      "consumable": true,
-      "min_rolls": 0,
-      "unobtainable": false,
-      "event_override": "Winter 2025"
-    },
-    {
-      "id": "herb_candy",
-      "name": "Herb Candy",
-      "inventory_name": "Herb Candy",
-      "search_text": "Herb Candy",
-      "category": "Item",
-      "availability": "event",
-      "usable": null,
-      "source_url": "https://sol-rng.fandom.com/wiki/Items",
-      "usage_reviewed": false,
-      "use_note": "Automatic use unavailable.",
-      "consumable": true,
-      "min_rolls": 0,
-      "unobtainable": false,
-      "event_override": "Winter 2025"
+      "event_override": "Halloween 2026",
+      "tier": "Misc",
+      "subtier": ""
     },
     {
       "id": "red_moon_potion",
@@ -1287,7 +1304,9 @@
       "source_url": "https://solsrngwiki.com/wiki/red-moon-potions/",
       "use_note": "50,000 rolls required.",
       "min_rolls": 50000,
-      "unobtainable": false
+      "unobtainable": false,
+      "tier": "Potion",
+      "subtier": "Other"
     },
     {
       "id": "miracle_rose",
@@ -1303,8 +1322,11 @@
       "use_note": "+200,000 luck for one roll.",
       "min_rolls": 0,
       "unobtainable": false,
-      "event_override": "Ado's Takeover"
+      "event_override": "Ado's Takeover",
+      "tier": "Potion",
+      "subtier": "Other"
     }
   ],
-  "consumables_only": true
+  "consumables_only": true,
+  "last_reviewed_utc": "2026-12-04"
 }
