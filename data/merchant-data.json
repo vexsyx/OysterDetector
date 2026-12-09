@@ -59,6 +59,8 @@
             "color": "0x080808",
             "thumbnail": "https://raw.githubusercontent.com/vexsyx/OysterDetector/refs/heads/main/assets/eden.png",
             "despawn_timer": 1800,
+            "despawn_aura": "Eden",
+            "despawn_biome": "",
             "disabled": [
                 true,
                 "Eden Detection is currently disabled until I find an ID that matches Eden's spawn. If you know any of Edens' ID, please contact me on Discord (vex.sys), ping me in the support server, or open an issue on GitHub."
@@ -77,6 +79,8 @@
             "color": "0x797aa0",
             "thumbnail": "https://raw.githubusercontent.com/vexsyx/OysterDetector/refs/heads/main/assets/sinister_s.png",
             "despawn_timer": 600,
+            "despawn_aura": "",
+            "despawn_biome": "GRAVEYARD",
             "include_ps_link": true,
             "disabled": [
                 true,
@@ -93,6 +97,8 @@
             "color": "0xad4815",
             "thumbnail": "https://raw.githubusercontent.com/vexsyx/OysterDetector/refs/heads/main/assets/sinister_p.png",
             "despawn_timer": 600,
+            "despawn_aura": "",
+            "despawn_biome": "PUMPKIN MOON",
             "include_ps_link": true,
             "disabled": [
                 true,
